@@ -1,0 +1,27 @@
+[2025-10-04 12:01:18] ==> START baseline_table: ['python3', '0_baseline_table.py']
+$ python3 0_baseline_table.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+[figure saved] ../results/tables/feature_screening/corr_heatmap.svg
+[figure saved] ../results/tables/feature_screening/corr_heatmap.pdf
+Baseline tables written to ../results/tables | Feature screening to ../results/tables/feature_screening
+[2025-10-04 12:01:20] <== END baseline_table rc=0
+[2025-10-04 12:01:20] ==> START baselines: ['python3', '1_run_baselines.py']
+$ python3 1_run_baselines.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+Traceback (most recent call last):
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 56, in <module>
+    main(sys.argv[1:])
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 52, in main
+    return runpy.run_path(target, run_name='__main__')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "1_run_baselines.py", line 12, in <module>
+    from utils_metrics import ensure_dir, evaluate_task, plot_multiclass_roc_train_test_ci, plot_confusion_grid_multitask
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/utils_metrics.py", line 5
+    from __future__ import annotations
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: from __future__ imports must occur at the beginning of the file
+[2025-10-04 12:01:21] <== END baselines rc=1
+[2025-10-04 12:01:21] ABORT due to failure at step baselines. Re-run with --resume to continue after fixing.

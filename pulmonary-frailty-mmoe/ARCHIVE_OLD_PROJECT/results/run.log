@@ -1,0 +1,1770 @@
+[2025-10-04 12:05:00] ==> START baseline_table: ['python3', '0_baseline_table.py']
+$ python3 0_baseline_table.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+[figure saved] ../results/tables/feature_screening/corr_heatmap.svg
+[figure saved] ../results/tables/feature_screening/corr_heatmap.pdf
+Baseline tables written to ../results/tables | Feature screening to ../results/tables/feature_screening
+[2025-10-04 12:05:02] <== END baseline_table rc=0
+[2025-10-04 12:05:02] ==> START baselines: ['python3', '1_run_baselines.py']
+$ python3 1_run_baselines.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+== Baseline: logreg ==
+[figure saved] ../results/baselines_simple/logreg/task_1/confusion_2013-frailty (baseline: logreg).svg
+[figure saved] ../results/baselines_simple/logreg/task_1/roc_2013-frailty (baseline: logreg).svg
+[figure saved] ../results/baselines_simple/logreg/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/logreg/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/logreg/task_2/confusion_2015-frailty (baseline: logreg).svg
+[figure saved] ../results/baselines_simple/logreg/task_2/roc_2015-frailty (baseline: logreg).svg
+[figure saved] ../results/baselines_simple/logreg/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/logreg/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/logreg/task_3/confusion_2018-frailty (baseline: logreg).svg
+[figure saved] ../results/baselines_simple/logreg/task_3/roc_2018-frailty (baseline: logreg).svg
+[figure saved] ../results/baselines_simple/logreg/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/logreg/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/logreg/confusion_grid.svg
+[figure saved] ../results/baselines_simple/logreg/confusion_grid.pdf
+== Baseline: lgbm ==
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000560 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.074707
+[LightGBM] [Info] Start training from score -1.122185
+[LightGBM] [Info] Start training from score -1.099509
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[figure saved] ../results/baselines_simple/lgbm/task_1/confusion_2013-frailty (baseline: lgbm).svg
+[figure saved] ../results/baselines_simple/lgbm/task_1/roc_2013-frailty (baseline: lgbm).svg
+[figure saved] ../results/baselines_simple/lgbm/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/lgbm/task_1/roc_train_test_ci.pdf
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.003622 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.080850
+[LightGBM] [Info] Start training from score -1.112144
+[LightGBM] [Info] Start training from score -1.103103
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[figure saved] ../results/baselines_simple/lgbm/task_2/confusion_2015-frailty (baseline: lgbm).svg
+[figure saved] ../results/baselines_simple/lgbm/task_2/roc_2015-frailty (baseline: lgbm).svg
+[figure saved] ../results/baselines_simple/lgbm/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/lgbm/task_2/roc_train_test_ci.pdf
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.011383 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.069471
+[LightGBM] [Info] Start training from score -1.106709
+[LightGBM] [Info] Start training from score -1.120352
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+[figure saved] ../results/baselines_simple/lgbm/task_3/confusion_2018-frailty (baseline: lgbm).svg
+[figure saved] ../results/baselines_simple/lgbm/task_3/roc_2018-frailty (baseline: lgbm).svg
+[figure saved] ../results/baselines_simple/lgbm/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/lgbm/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/lgbm/confusion_grid.svg
+[figure saved] ../results/baselines_simple/lgbm/confusion_grid.pdf
+== Baseline: svm ==
+[figure saved] ../results/baselines_simple/svm/task_1/confusion_2013-frailty (baseline: svm).svg
+[figure saved] ../results/baselines_simple/svm/task_1/roc_2013-frailty (baseline: svm).svg
+[figure saved] ../results/baselines_simple/svm/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/svm/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/svm/task_2/confusion_2015-frailty (baseline: svm).svg
+[figure saved] ../results/baselines_simple/svm/task_2/roc_2015-frailty (baseline: svm).svg
+[figure saved] ../results/baselines_simple/svm/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/svm/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/svm/task_3/confusion_2018-frailty (baseline: svm).svg
+[figure saved] ../results/baselines_simple/svm/task_3/roc_2018-frailty (baseline: svm).svg
+[figure saved] ../results/baselines_simple/svm/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/svm/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/svm/confusion_grid.svg
+[figure saved] ../results/baselines_simple/svm/confusion_grid.pdf
+== Baseline: knn ==
+[figure saved] ../results/baselines_simple/knn/task_1/confusion_2013-frailty (baseline: knn).svg
+[figure saved] ../results/baselines_simple/knn/task_1/roc_2013-frailty (baseline: knn).svg
+[figure saved] ../results/baselines_simple/knn/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/knn/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/knn/task_2/confusion_2015-frailty (baseline: knn).svg
+[figure saved] ../results/baselines_simple/knn/task_2/roc_2015-frailty (baseline: knn).svg
+[figure saved] ../results/baselines_simple/knn/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/knn/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/knn/task_3/confusion_2018-frailty (baseline: knn).svg
+[figure saved] ../results/baselines_simple/knn/task_3/roc_2018-frailty (baseline: knn).svg
+[figure saved] ../results/baselines_simple/knn/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/knn/task_3/roc_train_test_ci.pdf
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+  warnings.warn(
+[figure saved] ../results/baselines_simple/knn/confusion_grid.svg
+[figure saved] ../results/baselines_simple/knn/confusion_grid.pdf
+== Baseline: gb ==
+[figure saved] ../results/baselines_simple/gb/task_1/confusion_2013-frailty (baseline: gb).svg
+[figure saved] ../results/baselines_simple/gb/task_1/roc_2013-frailty (baseline: gb).svg
+[figure saved] ../results/baselines_simple/gb/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/gb/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/gb/task_2/confusion_2015-frailty (baseline: gb).svg
+[figure saved] ../results/baselines_simple/gb/task_2/roc_2015-frailty (baseline: gb).svg
+[figure saved] ../results/baselines_simple/gb/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/gb/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/gb/task_3/confusion_2018-frailty (baseline: gb).svg
+[figure saved] ../results/baselines_simple/gb/task_3/roc_2018-frailty (baseline: gb).svg
+[figure saved] ../results/baselines_simple/gb/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/gb/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/gb/confusion_grid.svg
+[figure saved] ../results/baselines_simple/gb/confusion_grid.pdf
+== Baseline: rf ==
+[figure saved] ../results/baselines_simple/rf/task_1/confusion_2013-frailty (baseline: rf).svg
+[figure saved] ../results/baselines_simple/rf/task_1/roc_2013-frailty (baseline: rf).svg
+[figure saved] ../results/baselines_simple/rf/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/rf/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/rf/task_2/confusion_2015-frailty (baseline: rf).svg
+[figure saved] ../results/baselines_simple/rf/task_2/roc_2015-frailty (baseline: rf).svg
+[figure saved] ../results/baselines_simple/rf/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/rf/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/rf/task_3/confusion_2018-frailty (baseline: rf).svg
+[figure saved] ../results/baselines_simple/rf/task_3/roc_2018-frailty (baseline: rf).svg
+[figure saved] ../results/baselines_simple/rf/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/rf/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/rf/confusion_grid.svg
+[figure saved] ../results/baselines_simple/rf/confusion_grid.pdf
+== Baseline: adb ==
+[figure saved] ../results/baselines_simple/adb/task_1/confusion_2013-frailty (baseline: adb).svg
+[figure saved] ../results/baselines_simple/adb/task_1/roc_2013-frailty (baseline: adb).svg
+[figure saved] ../results/baselines_simple/adb/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/adb/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/adb/task_2/confusion_2015-frailty (baseline: adb).svg
+[figure saved] ../results/baselines_simple/adb/task_2/roc_2015-frailty (baseline: adb).svg
+[figure saved] ../results/baselines_simple/adb/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/adb/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/adb/task_3/confusion_2018-frailty (baseline: adb).svg
+[figure saved] ../results/baselines_simple/adb/task_3/roc_2018-frailty (baseline: adb).svg
+[figure saved] ../results/baselines_simple/adb/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/adb/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/adb/confusion_grid.svg
+[figure saved] ../results/baselines_simple/adb/confusion_grid.pdf
+== Baseline: mlp ==
+[figure saved] ../results/baselines_simple/mlp/task_1/confusion_2013-frailty (baseline: mlp).svg
+[figure saved] ../results/baselines_simple/mlp/task_1/roc_2013-frailty (baseline: mlp).svg
+[figure saved] ../results/baselines_simple/mlp/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/mlp/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/mlp/task_2/confusion_2015-frailty (baseline: mlp).svg
+[figure saved] ../results/baselines_simple/mlp/task_2/roc_2015-frailty (baseline: mlp).svg
+[figure saved] ../results/baselines_simple/mlp/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/mlp/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/mlp/task_3/confusion_2018-frailty (baseline: mlp).svg
+[figure saved] ../results/baselines_simple/mlp/task_3/roc_2018-frailty (baseline: mlp).svg
+[figure saved] ../results/baselines_simple/mlp/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/mlp/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/mlp/confusion_grid.svg
+[figure saved] ../results/baselines_simple/mlp/confusion_grid.pdf
+== Baseline: cnn ==
+[CNN] epoch 10/10 loss=0.9087
+[figure saved] ../results/baselines_simple/cnn/task_1/confusion_2013-frailty (baseline: cnn).svg
+[figure saved] ../results/baselines_simple/cnn/task_1/roc_2013-frailty (baseline: cnn).svg
+[figure saved] ../results/baselines_simple/cnn/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/cnn/task_1/roc_train_test_ci.pdf
+[CNN] epoch 10/10 loss=0.9456
+[figure saved] ../results/baselines_simple/cnn/task_2/confusion_2015-frailty (baseline: cnn).svg
+[figure saved] ../results/baselines_simple/cnn/task_2/roc_2015-frailty (baseline: cnn).svg
+[figure saved] ../results/baselines_simple/cnn/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/cnn/task_2/roc_train_test_ci.pdf
+[CNN] epoch 10/10 loss=0.9860
+[figure saved] ../results/baselines_simple/cnn/task_3/confusion_2018-frailty (baseline: cnn).svg
+[figure saved] ../results/baselines_simple/cnn/task_3/roc_2018-frailty (baseline: cnn).svg
+[figure saved] ../results/baselines_simple/cnn/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/cnn/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/cnn/confusion_grid.svg
+[figure saved] ../results/baselines_simple/cnn/confusion_grid.pdf
+== Baseline: tabtr ==
+[figure saved] ../results/baselines_simple/tabtr/task_1/confusion_2013-frailty (baseline: tabtr).svg
+[figure saved] ../results/baselines_simple/tabtr/task_1/roc_2013-frailty (baseline: tabtr).svg
+[figure saved] ../results/baselines_simple/tabtr/task_1/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/tabtr/task_1/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/tabtr/task_2/confusion_2015-frailty (baseline: tabtr).svg
+[figure saved] ../results/baselines_simple/tabtr/task_2/roc_2015-frailty (baseline: tabtr).svg
+[figure saved] ../results/baselines_simple/tabtr/task_2/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/tabtr/task_2/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/tabtr/task_3/confusion_2018-frailty (baseline: tabtr).svg
+[figure saved] ../results/baselines_simple/tabtr/task_3/roc_2018-frailty (baseline: tabtr).svg
+[figure saved] ../results/baselines_simple/tabtr/task_3/roc_train_test_ci.svg
+[figure saved] ../results/baselines_simple/tabtr/task_3/roc_train_test_ci.pdf
+[figure saved] ../results/baselines_simple/tabtr/confusion_grid.svg
+[figure saved] ../results/baselines_simple/tabtr/confusion_grid.pdf
+Saved: ../results/baselines_simple/metrics_test_summary.csv
+[2025-10-04 12:09:07] <== END baselines rc=0
+[2025-10-04 12:09:07] ==> START hetero_experts: ['python3', '2_run_hetero_moe.py']
+$ python3 2_run_hetero_moe.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1272: FutureWarning: 'multi_class' was deprecated in version 1.5 and will be removed in 1.8. From then on, it will always use 'multinomial'. Leave it to its default value to avoid this warning.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1272: FutureWarning: 'multi_class' was deprecated in version 1.5 and will be removed in 1.8. From then on, it will always use 'multinomial'. Leave it to its default value to avoid this warning.
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1272: FutureWarning: 'multi_class' was deprecated in version 1.5 and will be removed in 1.8. From then on, it will always use 'multinomial'. Leave it to its default value to avoid this warning.
+  warnings.warn(
+Task 1: expert lgbm
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000713 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3222
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.082683
+[LightGBM] [Info] Start training from score -1.117459
+[LightGBM] [Info] Start training from score -1.096002
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000459 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3237
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.067365
+[LightGBM] [Info] Start training from score -1.115179
+[LightGBM] [Info] Start training from score -1.114041
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000576 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3236
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.084891
+[LightGBM] [Info] Start training from score -1.125482
+[LightGBM] [Info] Start training from score -1.085996
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000368 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3187
+[LightGBM] [Info] Number of data points in the train set: 2679, number of used features: 27
+[LightGBM] [Info] Start training from score -1.069913
+[LightGBM] [Info] Start training from score -1.120118
+[LightGBM] [Info] Start training from score -1.106482
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000406 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3090
+[LightGBM] [Info] Number of data points in the train set: 2679, number of used features: 27
+[LightGBM] [Info] Start training from score -1.068825
+[LightGBM] [Info] Start training from score -1.132784
+[LightGBM] [Info] Start training from score -1.095258
+Task 1: expert svm
+Task 1: expert mlp
+[figure saved] ../results/hetero_moe/task_1/confusion_2013-frailty (hetero_experts).svg
+[figure saved] ../results/hetero_moe/task_1/roc_2013-frailty (hetero_experts).svg
+Task 2: expert lgbm
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000630 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3222
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.093770
+[LightGBM] [Info] Start training from score -1.112904
+[LightGBM] [Info] Start training from score -1.089320
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.002092 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3237
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.074995
+[LightGBM] [Info] Start training from score -1.103854
+[LightGBM] [Info] Start training from score -1.117459
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000553 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3236
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.083786
+[LightGBM] [Info] Start training from score -1.120890
+[LightGBM] [Info] Start training from score -1.091542
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000441 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3187
+[LightGBM] [Info] Number of data points in the train set: 2679, number of used features: 27
+[LightGBM] [Info] Start training from score -1.080854
+[LightGBM] [Info] Start training from score -1.091916
+[LightGBM] [Info] Start training from score -1.123557
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000470 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3090
+[LightGBM] [Info] Number of data points in the train set: 2679, number of used features: 27
+[LightGBM] [Info] Start training from score -1.071001
+[LightGBM] [Info] Start training from score -1.131626
+[LightGBM] [Info] Start training from score -1.094143
+Task 2: expert svm
+Task 2: expert mlp
+[figure saved] ../results/hetero_moe/task_2/confusion_2015-frailty (hetero_experts).svg
+[figure saved] ../results/hetero_moe/task_2/roc_2015-frailty (hetero_experts).svg
+Task 3: expert lgbm
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000470 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3222
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.081581
+[LightGBM] [Info] Start training from score -1.093770
+[LightGBM] [Info] Start training from score -1.120890
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000534 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3237
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.054420
+[LightGBM] [Info] Start training from score -1.094885
+[LightGBM] [Info] Start training from score -1.148766
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000496 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3236
+[LightGBM] [Info] Number of data points in the train set: 2678, number of used features: 27
+[LightGBM] [Info] Start training from score -1.067365
+[LightGBM] [Info] Start training from score -1.140555
+[LightGBM] [Info] Start training from score -1.089320
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000574 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3187
+[LightGBM] [Info] Number of data points in the train set: 2679, number of used features: 27
+[LightGBM] [Info] Start training from score -1.067739
+[LightGBM] [Info] Start training from score -1.096375
+[LightGBM] [Info] Start training from score -1.132784
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000448 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3090
+[LightGBM] [Info] Number of data points in the train set: 2679, number of used features: 27
+[LightGBM] [Info] Start training from score -1.076463
+[LightGBM] [Info] Start training from score -1.108742
+[LightGBM] [Info] Start training from score -1.111007
+Task 3: expert svm
+Task 3: expert mlp
+[figure saved] ../results/hetero_moe/task_3/confusion_2018-frailty (hetero_experts).svg
+[figure saved] ../results/hetero_moe/task_3/roc_2018-frailty (hetero_experts).svg
+Saved: ../results/hetero_moe/metrics_test_summary.csv
+[2025-10-04 12:13:53] <== END hetero_experts rc=0
+[2025-10-04 12:13:53] ==> START mmoe_lightgbm: ['python3', '3_Lightgbm+mmoe.py']
+$ python3 3_Lightgbm+mmoe.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[I 2025-10-04 12:13:57,544] A new study created in memory with name: no-name-3827f280-8544-4b3a-a056-3f4c4edfb52b
+[I 2025-10-04 12:13:58,269] Trial 0 finished with value: 4.2138150334358215 and parameters: {'num_experts': 8, 'expert_hidden_units': 187, 'lr': 0.0014086056072255993}. Best is trial 0 with value: 4.2138150334358215.
+[I 2025-10-04 12:13:58,392] Trial 1 finished with value: 4.4019357562065125 and parameters: {'num_experts': 8, 'expert_hidden_units': 70, 'lr': 0.00015043649306061384}. Best is trial 0 with value: 4.2138150334358215.
+[I 2025-10-04 12:13:58,491] Trial 2 finished with value: 4.320563852787018 and parameters: {'num_experts': 5, 'expert_hidden_units': 224, 'lr': 0.0005129620425577761}. Best is trial 0 with value: 4.2138150334358215.
+[I 2025-10-04 12:13:58,581] Trial 3 finished with value: 4.387853622436523 and parameters: {'num_experts': 4, 'expert_hidden_units': 134, 'lr': 0.00019034033376043652}. Best is trial 0 with value: 4.2138150334358215.
+[I 2025-10-04 12:13:58,695] Trial 4 finished with value: 4.381931126117706 and parameters: {'num_experts': 8, 'expert_hidden_units': 74, 'lr': 0.0014365368810941546}. Best is trial 0 with value: 4.2138150334358215.
+[I 2025-10-04 12:13:58,792] Trial 5 finished with value: 4.361784040927887 and parameters: {'num_experts': 5, 'expert_hidden_units': 71, 'lr': 0.0019091777249699718}. Best is trial 0 with value: 4.2138150334358215.
+[I 2025-10-04 12:13:58,908] Trial 6 finished with value: 3.6144508719444275 and parameters: {'num_experts': 8, 'expert_hidden_units': 228, 'lr': 0.0046454399978559284}. Best is trial 6 with value: 3.6144508719444275.
+[I 2025-10-04 12:13:58,996] Trial 7 finished with value: 4.367580533027649 and parameters: {'num_experts': 4, 'expert_hidden_units': 178, 'lr': 0.00014991198709171866}. Best is trial 6 with value: 3.6144508719444275.
+[I 2025-10-04 12:13:59,101] Trial 8 finished with value: 4.383456885814667 and parameters: {'num_experts': 6, 'expert_hidden_units': 256, 'lr': 0.00011029797930540843}. Best is trial 6 with value: 3.6144508719444275.
+[I 2025-10-04 12:13:59,194] Trial 9 finished with value: 4.389807820320129 and parameters: {'num_experts': 4, 'expert_hidden_units': 187, 'lr': 0.00010059744253455216}. Best is trial 6 with value: 3.6144508719444275.
+[I 2025-10-04 12:13:59,311] Trial 10 finished with value: 4.396777629852295 and parameters: {'num_experts': 7, 'expert_hidden_units': 135, 'lr': 0.00991519135297792}. Best is trial 6 with value: 3.6144508719444275.
+[I 2025-10-04 12:13:59,436] Trial 11 finished with value: 3.7219261825084686 and parameters: {'num_experts': 7, 'expert_hidden_units': 223, 'lr': 0.003839698863237623}. Best is trial 6 with value: 3.6144508719444275.
+[I 2025-10-04 12:13:59,555] Trial 12 finished with value: 3.503190040588379 and parameters: {'num_experts': 7, 'expert_hidden_units': 230, 'lr': 0.005203527537262399}. Best is trial 12 with value: 3.503190040588379.
+[I 2025-10-04 12:13:59,673] Trial 13 finished with value: 3.3310820758342743 and parameters: {'num_experts': 7, 'expert_hidden_units': 251, 'lr': 0.008629833459262264}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:13:59,799] Trial 14 finished with value: 3.381090819835663 and parameters: {'num_experts': 7, 'expert_hidden_units': 244, 'lr': 0.007685415545203015}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:13:59,908] Trial 15 finished with value: 3.3420388400554657 and parameters: {'num_experts': 6, 'expert_hidden_units': 247, 'lr': 0.009598069785779961}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,016] Trial 16 finished with value: 3.815881848335266 and parameters: {'num_experts': 6, 'expert_hidden_units': 211, 'lr': 0.002710671421599468}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,118] Trial 17 finished with value: 4.348735094070435 and parameters: {'num_experts': 5, 'expert_hidden_units': 145, 'lr': 0.0006648638082409098}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,222] Trial 18 finished with value: 4.372896254062653 and parameters: {'num_experts': 6, 'expert_hidden_units': 102, 'lr': 0.006868242627173714}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,327] Trial 19 finished with value: 3.7075986862182617 and parameters: {'num_experts': 6, 'expert_hidden_units': 203, 'lr': 0.0030898221086637437}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,439] Trial 20 finished with value: 4.3523476123809814 and parameters: {'num_experts': 7, 'expert_hidden_units': 253, 'lr': 0.00032768044161908446}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,553] Trial 21 finished with value: 3.3635882437229156 and parameters: {'num_experts': 7, 'expert_hidden_units': 246, 'lr': 0.008452623701774959}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,657] Trial 22 finished with value: 3.3558431565761566 and parameters: {'num_experts': 6, 'expert_hidden_units': 241, 'lr': 0.00964711714592957}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,763] Trial 23 finished with value: 3.471254974603653 and parameters: {'num_experts': 6, 'expert_hidden_units': 205, 'lr': 0.005763023253293776}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,859] Trial 24 finished with value: 3.3556493520736694 and parameters: {'num_experts': 5, 'expert_hidden_units': 239, 'lr': 0.0094011082030466}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:00,959] Trial 25 finished with value: 3.8196739852428436 and parameters: {'num_experts': 5, 'expert_hidden_units': 166, 'lr': 0.0026915229160148187}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:01,056] Trial 26 finished with value: 3.4270818531513214 and parameters: {'num_experts': 5, 'expert_hidden_units': 239, 'lr': 0.0040275559942108}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:01,156] Trial 27 finished with value: 3.387642741203308 and parameters: {'num_experts': 5, 'expert_hidden_units': 213, 'lr': 0.00597099070167328}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:01,263] Trial 28 finished with value: 3.9786345064640045 and parameters: {'num_experts': 6, 'expert_hidden_units': 198, 'lr': 0.0019038816191707677}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:01,362] Trial 29 finished with value: 3.3324752151966095 and parameters: {'num_experts': 5, 'expert_hidden_units': 256, 'lr': 0.006873779776896952}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:01,473] Trial 30 finished with value: 4.238721966743469 and parameters: {'num_experts': 7, 'expert_hidden_units': 216, 'lr': 0.0009470643766410928}. Best is trial 13 with value: 3.3310820758342743.
+[I 2025-10-04 12:14:01,570] Trial 31 finished with value: 3.3256933987140656 and parameters: {'num_experts': 5, 'expert_hidden_units': 256, 'lr': 0.007728413785963002}. Best is trial 31 with value: 3.3256933987140656.
+[I 2025-10-04 12:14:01,661] Trial 32 finished with value: 3.236291289329529 and parameters: {'num_experts': 4, 'expert_hidden_units': 250, 'lr': 0.006477252835355365}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:01,755] Trial 33 finished with value: 3.2876850068569183 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.006616209647293895}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:01,847] Trial 34 finished with value: 3.3916901350021362 and parameters: {'num_experts': 4, 'expert_hidden_units': 233, 'lr': 0.0038110815494998246}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:01,942] Trial 35 finished with value: 3.303802639245987 and parameters: {'num_experts': 4, 'expert_hidden_units': 220, 'lr': 0.005288167834289713}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,047] Trial 36 finished with value: 3.7345542311668396 and parameters: {'num_experts': 4, 'expert_hidden_units': 222, 'lr': 0.002203747945959266}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,150] Trial 37 finished with value: 3.9854926764965057 and parameters: {'num_experts': 4, 'expert_hidden_units': 231, 'lr': 0.001275894738781394}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,245] Trial 38 finished with value: 3.3793673515319824 and parameters: {'num_experts': 4, 'expert_hidden_units': 194, 'lr': 0.004874290723246459}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,337] Trial 39 finished with value: 4.2804054617881775 and parameters: {'num_experts': 4, 'expert_hidden_units': 89, 'lr': 0.0031548213110738207}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,434] Trial 40 finished with value: 4.332231163978577 and parameters: {'num_experts': 4, 'expert_hidden_units': 178, 'lr': 0.00038704505223773614}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,528] Trial 41 finished with value: 3.255076766014099 and parameters: {'num_experts': 4, 'expert_hidden_units': 250, 'lr': 0.006636188967439473}. Best is trial 32 with value: 3.236291289329529.
+[I 2025-10-04 12:14:02,621] Trial 42 finished with value: 3.232494443655014 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.005371317501953417}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:02,713] Trial 43 finished with value: 3.2947203516960144 and parameters: {'num_experts': 4, 'expert_hidden_units': 238, 'lr': 0.006100344754224871}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:02,812] Trial 44 finished with value: 3.346799314022064 and parameters: {'num_experts': 4, 'expert_hidden_units': 234, 'lr': 0.003952937038962112}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:02,909] Trial 45 finished with value: 3.3071973621845245 and parameters: {'num_experts': 4, 'expert_hidden_units': 245, 'lr': 0.006491701707697064}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:03,001] Trial 46 finished with value: 3.3392657339572906 and parameters: {'num_experts': 4, 'expert_hidden_units': 227, 'lr': 0.004845674288334061}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:03,093] Trial 47 finished with value: 3.3762958347797394 and parameters: {'num_experts': 4, 'expert_hidden_units': 237, 'lr': 0.0033143996857123645}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:03,186] Trial 48 finished with value: 3.670303374528885 and parameters: {'num_experts': 4, 'expert_hidden_units': 249, 'lr': 0.0019475482346846416}. Best is trial 42 with value: 3.232494443655014.
+[I 2025-10-04 12:14:03,284] Trial 49 finished with value: 3.160860300064087 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.006743050853499826}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,392] Trial 50 finished with value: 3.3683376908302307 and parameters: {'num_experts': 5, 'expert_hidden_units': 256, 'lr': 0.004252288936961237}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,486] Trial 51 finished with value: 3.2503554821014404 and parameters: {'num_experts': 4, 'expert_hidden_units': 246, 'lr': 0.007143520973925429}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,578] Trial 52 finished with value: 3.2328293919563293 and parameters: {'num_experts': 4, 'expert_hidden_units': 249, 'lr': 0.0074642329044598155}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,682] Trial 53 finished with value: 3.3165148496627808 and parameters: {'num_experts': 4, 'expert_hidden_units': 247, 'lr': 0.007576521440092681}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,774] Trial 54 finished with value: 3.523972123861313 and parameters: {'num_experts': 4, 'expert_hidden_units': 109, 'lr': 0.008008411771209333}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,868] Trial 55 finished with value: 3.343613862991333 and parameters: {'num_experts': 4, 'expert_hidden_units': 230, 'lr': 0.004826803639198449}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:03,959] Trial 56 finished with value: 3.330670952796936 and parameters: {'num_experts': 4, 'expert_hidden_units': 245, 'lr': 0.005532894014658225}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,056] Trial 57 finished with value: 3.3641934990882874 and parameters: {'num_experts': 5, 'expert_hidden_units': 225, 'lr': 0.007018714200770611}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,150] Trial 58 finished with value: 4.331352710723877 and parameters: {'num_experts': 4, 'expert_hidden_units': 247, 'lr': 0.00020638957697767754}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,244] Trial 59 finished with value: 3.3615790009498596 and parameters: {'num_experts': 4, 'expert_hidden_units': 241, 'lr': 0.009753544530529396}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,347] Trial 60 finished with value: 3.7836044132709503 and parameters: {'num_experts': 5, 'expert_hidden_units': 207, 'lr': 0.002523518715457475}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,440] Trial 61 finished with value: 3.2983502447605133 and parameters: {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.005930836029482257}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,532] Trial 62 finished with value: 3.3136362433433533 and parameters: {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.008444569138173796}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,625] Trial 63 finished with value: 3.1702480912208557 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.006867218554148194}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,745] Trial 64 finished with value: 3.715764671564102 and parameters: {'num_experts': 8, 'expert_hidden_units': 241, 'lr': 0.003451212549117851}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,837] Trial 65 finished with value: 3.6274001002311707 and parameters: {'num_experts': 4, 'expert_hidden_units': 151, 'lr': 0.0044363349877932735}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:04,929] Trial 66 finished with value: 3.352047175168991 and parameters: {'num_experts': 4, 'expert_hidden_units': 233, 'lr': 0.008682942459218424}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:05,022] Trial 67 finished with value: 3.317487955093384 and parameters: {'num_experts': 4, 'expert_hidden_units': 218, 'lr': 0.007116785194614578}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:05,121] Trial 68 finished with value: 3.3569235503673553 and parameters: {'num_experts': 5, 'expert_hidden_units': 251, 'lr': 0.0056397254014910175}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:05,214] Trial 69 finished with value: 3.2978124618530273 and parameters: {'num_experts': 4, 'expert_hidden_units': 242, 'lr': 0.007630676743794362}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:05,313] Trial 70 finished with value: 4.268226325511932 and parameters: {'num_experts': 5, 'expert_hidden_units': 236, 'lr': 0.0006554952839292601}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:05,405] Trial 71 finished with value: 3.2522843182086945 and parameters: {'num_experts': 4, 'expert_hidden_units': 255, 'lr': 0.0061956707570513195}. Best is trial 49 with value: 3.160860300064087.
+[I 2025-10-04 12:14:05,504] Trial 72 finished with value: 3.1278413832187653 and parameters: {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.005245208669598425}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:05,598] Trial 73 finished with value: 3.2658123075962067 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.004838980850107821}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:05,691] Trial 74 finished with value: 3.35401052236557 and parameters: {'num_experts': 4, 'expert_hidden_units': 245, 'lr': 0.008787148488989283}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:05,784] Trial 75 finished with value: 3.363534152507782 and parameters: {'num_experts': 4, 'expert_hidden_units': 226, 'lr': 0.0036902158398792596}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:05,883] Trial 76 finished with value: 3.198707193136215 and parameters: {'num_experts': 4, 'expert_hidden_units': 252, 'lr': 0.006104866635740871}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:05,982] Trial 77 finished with value: 3.295297771692276 and parameters: {'num_experts': 4, 'expert_hidden_units': 238, 'lr': 0.005452838187309845}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,081] Trial 78 finished with value: 3.3452615439891815 and parameters: {'num_experts': 4, 'expert_hidden_units': 130, 'lr': 0.009997382917755615}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,178] Trial 79 finished with value: 3.256480425596237 and parameters: {'num_experts': 4, 'expert_hidden_units': 250, 'lr': 0.004272754323573755}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,280] Trial 80 finished with value: 3.3725579380989075 and parameters: {'num_experts': 5, 'expert_hidden_units': 245, 'lr': 0.0052560149228303675}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,384] Trial 81 finished with value: 3.2992173731327057 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.006436120179473223}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,482] Trial 82 finished with value: 3.256226599216461 and parameters: {'num_experts': 4, 'expert_hidden_units': 252, 'lr': 0.006123506864403126}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,577] Trial 83 finished with value: 3.3308196663856506 and parameters: {'num_experts': 4, 'expert_hidden_units': 241, 'lr': 0.007810059597033145}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,673] Trial 84 finished with value: 4.396172761917114 and parameters: {'num_experts': 4, 'expert_hidden_units': 65, 'lr': 0.0071267297133158795}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,772] Trial 85 finished with value: 3.3228555619716644 and parameters: {'num_experts': 4, 'expert_hidden_units': 234, 'lr': 0.004655655431440039}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,870] Trial 86 finished with value: 3.2485308051109314 and parameters: {'num_experts': 4, 'expert_hidden_units': 249, 'lr': 0.008871157424337512}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:06,975] Trial 87 finished with value: 3.2713624835014343 and parameters: {'num_experts': 4, 'expert_hidden_units': 248, 'lr': 0.009137402693023065}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,067] Trial 88 finished with value: 3.314754605293274 and parameters: {'num_experts': 4, 'expert_hidden_units': 230, 'lr': 0.008266112789813884}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,164] Trial 89 finished with value: 3.9069017469882965 and parameters: {'num_experts': 4, 'expert_hidden_units': 244, 'lr': 0.0013379413529579155}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,257] Trial 90 finished with value: 3.287039190530777 and parameters: {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.005229552791159616}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,357] Trial 91 finished with value: 3.260831594467163 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.006254571195752402}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,449] Trial 92 finished with value: 3.3135052919387817 and parameters: {'num_experts': 4, 'expert_hidden_units': 252, 'lr': 0.006873986138600673}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,542] Trial 93 finished with value: 3.328507959842682 and parameters: {'num_experts': 4, 'expert_hidden_units': 238, 'lr': 0.0075528239178177725}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,639] Trial 94 finished with value: 3.247811019420624 and parameters: {'num_experts': 4, 'expert_hidden_units': 246, 'lr': 0.005833683579405828}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,731] Trial 95 finished with value: 4.008497208356857 and parameters: {'num_experts': 4, 'expert_hidden_units': 247, 'lr': 0.0011183634578854277}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,850] Trial 96 finished with value: 3.553241342306137 and parameters: {'num_experts': 8, 'expert_hidden_units': 235, 'lr': 0.005707508890268011}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:07,948] Trial 97 finished with value: 3.2983633875846863 and parameters: {'num_experts': 4, 'expert_hidden_units': 243, 'lr': 0.009145885498305244}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:08,049] Trial 98 finished with value: 3.508784741163254 and parameters: {'num_experts': 4, 'expert_hidden_units': 222, 'lr': 0.002910220087089526}. Best is trial 72 with value: 3.1278413832187653.
+[I 2025-10-04 12:14:08,144] Trial 99 finished with value: 3.313328593969345 and parameters: {'num_experts': 4, 'expert_hidden_units': 249, 'lr': 0.004042301963940017}. Best is trial 72 with value: 3.1278413832187653.
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.002499 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.074707
+[LightGBM] [Info] Start training from score -1.122185
+[LightGBM] [Info] Start training from score -1.099509
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000714 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.073832
+[LightGBM] [Info] Start training from score -1.114873
+[LightGBM] [Info] Start training from score -1.107613
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000583 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.081731
+[LightGBM] [Info] Start training from score -1.095928
+[LightGBM] [Info] Start training from score -1.118522
+Best trial: score 3.1278413832187653,/nparams {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.005245208669598425}
+Starting epoch 1/200
+Traceback (most recent call last):
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 56, in <module>
+    main(sys.argv[1:])
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 52, in main
+    return runpy.run_path(target, run_name='__main__')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "3_Lightgbm+mmoe.py", line 316, in <module>
+    val_outputs = model(X_test)
+                  ^^^^^
+NameError: name 'model' is not defined
+[2025-10-04 12:14:08] <== END mmoe_lightgbm rc=1
+[2025-10-04 12:14:08] ABORT due to failure at step mmoe_lightgbm. Re-run with --resume to continue after fixing.
+[2025-10-04 12:39:14] skip completed: baseline_table
+[2025-10-04 12:39:14] skip completed: baselines
+[2025-10-04 12:39:14] skip completed: hetero_experts
+[2025-10-04 12:39:14] ==> START mmoe_lightgbm: ['python3', '3_Lightgbm+mmoe.py']
+$ python3 3_Lightgbm+mmoe.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[I 2025-10-04 12:39:19,295] A new study created in memory with name: no-name-05946a5f-6740-4c2d-b80a-78b35545b96f
+[I 2025-10-04 12:39:20,261] Trial 0 finished with value: 3.5150828063488007 and parameters: {'num_experts': 5, 'expert_hidden_units': 251, 'lr': 0.002597148873466666}. Best is trial 0 with value: 3.5150828063488007.
+[I 2025-10-04 12:39:20,400] Trial 1 finished with value: 3.3004820346832275 and parameters: {'num_experts': 6, 'expert_hidden_units': 180, 'lr': 0.009244780606497232}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:20,553] Trial 2 finished with value: 4.380328595638275 and parameters: {'num_experts': 7, 'expert_hidden_units': 139, 'lr': 0.0003259391368962766}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:20,681] Trial 3 finished with value: 4.32354211807251 and parameters: {'num_experts': 5, 'expert_hidden_units': 111, 'lr': 0.001881585723456735}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:20,829] Trial 4 finished with value: 4.350541174411774 and parameters: {'num_experts': 7, 'expert_hidden_units': 127, 'lr': 0.001115224162427647}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:20,969] Trial 5 finished with value: 3.3204484283924103 and parameters: {'num_experts': 5, 'expert_hidden_units': 176, 'lr': 0.00800483492772805}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,077] Trial 6 finished with value: 4.35432231426239 and parameters: {'num_experts': 7, 'expert_hidden_units': 136, 'lr': 0.0005104533619472659}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,184] Trial 7 finished with value: 3.355558931827545 and parameters: {'num_experts': 6, 'expert_hidden_units': 173, 'lr': 0.008417529554769567}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,287] Trial 8 finished with value: 4.35592782497406 and parameters: {'num_experts': 6, 'expert_hidden_units': 237, 'lr': 0.00020156745898882743}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,381] Trial 9 finished with value: 3.3394350707530975 and parameters: {'num_experts': 5, 'expert_hidden_units': 149, 'lr': 0.008135965344964153}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,504] Trial 10 finished with value: 4.398955821990967 and parameters: {'num_experts': 8, 'expert_hidden_units': 76, 'lr': 0.00010984218042443945}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,604] Trial 11 finished with value: 3.389901101589203 and parameters: {'num_experts': 4, 'expert_hidden_units': 199, 'lr': 0.003989650148125314}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,706] Trial 12 finished with value: 3.3185008466243744 and parameters: {'num_experts': 4, 'expert_hidden_units': 196, 'lr': 0.005360595248559446}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,801] Trial 13 finished with value: 3.398107796907425 and parameters: {'num_experts': 4, 'expert_hidden_units': 211, 'lr': 0.003956803084514861}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:21,895] Trial 14 finished with value: 3.386416435241699 and parameters: {'num_experts': 4, 'expert_hidden_units': 204, 'lr': 0.004033658774586125}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,000] Trial 15 finished with value: 4.114945948123932 and parameters: {'num_experts': 6, 'expert_hidden_units': 226, 'lr': 0.0011114347796572848}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,121] Trial 16 finished with value: 4.151250779628754 and parameters: {'num_experts': 8, 'expert_hidden_units': 184, 'lr': 0.0020434133237814834}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,229] Trial 17 finished with value: 3.630062460899353 and parameters: {'num_experts': 6, 'expert_hidden_units': 159, 'lr': 0.005478162506299052}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,326] Trial 18 finished with value: 4.1656560599803925 and parameters: {'num_experts': 4, 'expert_hidden_units': 84, 'lr': 0.00929934964355325}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,444] Trial 19 finished with value: 4.335179388523102 and parameters: {'num_experts': 7, 'expert_hidden_units': 186, 'lr': 0.0006183697464986927}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,544] Trial 20 finished with value: 3.59510400891304 and parameters: {'num_experts': 5, 'expert_hidden_units': 226, 'lr': 0.002839755564941453}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,643] Trial 21 finished with value: 3.4184009730815887 and parameters: {'num_experts': 5, 'expert_hidden_units': 171, 'lr': 0.005881372405354653}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,746] Trial 22 finished with value: 3.339463919401169 and parameters: {'num_experts': 5, 'expert_hidden_units': 196, 'lr': 0.006231045972385379}. Best is trial 1 with value: 3.3004820346832275.
+[I 2025-10-04 12:39:22,844] Trial 23 finished with value: 3.2860062420368195 and parameters: {'num_experts': 4, 'expert_hidden_units': 166, 'lr': 0.009334405403866701}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:22,946] Trial 24 finished with value: 3.446212887763977 and parameters: {'num_experts': 4, 'expert_hidden_units': 159, 'lr': 0.005178080388994156}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,041] Trial 25 finished with value: 3.3445944786071777 and parameters: {'num_experts': 4, 'expert_hidden_units': 120, 'lr': 0.00942286354167847}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,134] Trial 26 finished with value: 3.856913238763809 and parameters: {'num_experts': 4, 'expert_hidden_units': 215, 'lr': 0.0015966460623904847}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,238] Trial 27 finished with value: 3.533660978078842 and parameters: {'num_experts': 4, 'expert_hidden_units': 190, 'lr': 0.0030709884886771584}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,348] Trial 28 finished with value: 4.291360855102539 and parameters: {'num_experts': 6, 'expert_hidden_units': 106, 'lr': 0.005994184334881557}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,462] Trial 29 finished with value: 3.4760695099830627 and parameters: {'num_experts': 5, 'expert_hidden_units': 237, 'lr': 0.003255170436539379}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,583] Trial 30 finished with value: 4.278536140918732 and parameters: {'num_experts': 8, 'expert_hidden_units': 147, 'lr': 0.002329146740883669}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,689] Trial 31 finished with value: 3.3415930569171906 and parameters: {'num_experts': 5, 'expert_hidden_units': 174, 'lr': 0.007011158934869164}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,794] Trial 32 finished with value: 3.321707308292389 and parameters: {'num_experts': 5, 'expert_hidden_units': 174, 'lr': 0.00955315530436813}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:23,899] Trial 33 finished with value: 3.460627853870392 and parameters: {'num_experts': 4, 'expert_hidden_units': 165, 'lr': 0.004385447626109762}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,000] Trial 34 finished with value: 3.527415692806244 and parameters: {'num_experts': 5, 'expert_hidden_units': 150, 'lr': 0.007045887308335716}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,112] Trial 35 finished with value: 3.6064106822013855 and parameters: {'num_experts': 6, 'expert_hidden_units': 182, 'lr': 0.004650541295095036}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,225] Trial 36 finished with value: 4.204225540161133 and parameters: {'num_experts': 7, 'expert_hidden_units': 136, 'lr': 0.0073207536690621374}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,328] Trial 37 finished with value: 4.068961501121521 and parameters: {'num_experts': 5, 'expert_hidden_units': 209, 'lr': 0.0015170131426390228}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,421] Trial 38 finished with value: 4.237542629241943 and parameters: {'num_experts': 4, 'expert_hidden_units': 248, 'lr': 0.0006266591813181751}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,541] Trial 39 finished with value: 3.339053899049759 and parameters: {'num_experts': 7, 'expert_hidden_units': 194, 'lr': 0.009821703942851846}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,649] Trial 40 finished with value: 4.348191261291504 and parameters: {'num_experts': 6, 'expert_hidden_units': 163, 'lr': 0.0002938292535743736}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,749] Trial 41 finished with value: 3.3104600310325623 and parameters: {'num_experts': 5, 'expert_hidden_units': 179, 'lr': 0.00803570920902118}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,854] Trial 42 finished with value: 3.352085590362549 and parameters: {'num_experts': 5, 'expert_hidden_units': 181, 'lr': 0.0074535601097289956}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:24,964] Trial 43 finished with value: 3.9222264885902405 and parameters: {'num_experts': 6, 'expert_hidden_units': 154, 'lr': 0.007747862195499599}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:25,061] Trial 44 finished with value: 3.37193962931633 and parameters: {'num_experts': 4, 'expert_hidden_units': 220, 'lr': 0.0036566437319798927}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:25,167] Trial 45 finished with value: 3.392762154340744 and parameters: {'num_experts': 5, 'expert_hidden_units': 201, 'lr': 0.004985948250092382}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:25,279] Trial 46 finished with value: 4.383509516716003 and parameters: {'num_experts': 4, 'expert_hidden_units': 140, 'lr': 0.00010644067690933526}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:25,389] Trial 47 finished with value: 3.5078620314598083 and parameters: {'num_experts': 6, 'expert_hidden_units': 171, 'lr': 0.006360669809003874}. Best is trial 23 with value: 3.2860062420368195.
+[I 2025-10-04 12:39:25,498] Trial 48 finished with value: 3.280551642179489 and parameters: {'num_experts': 4, 'expert_hidden_units': 189, 'lr': 0.008289355237327328}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:25,594] Trial 49 finished with value: 4.1566479206085205 and parameters: {'num_experts': 4, 'expert_hidden_units': 189, 'lr': 0.0008511775581944283}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:25,694] Trial 50 finished with value: 3.3167302906513214 and parameters: {'num_experts': 4, 'expert_hidden_units': 205, 'lr': 0.0052482012145119794}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:25,789] Trial 51 finished with value: 3.296288013458252 and parameters: {'num_experts': 4, 'expert_hidden_units': 198, 'lr': 0.00831466947573976}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:25,886] Trial 52 finished with value: 3.290047377347946 and parameters: {'num_experts': 4, 'expert_hidden_units': 206, 'lr': 0.00790219262651419}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:25,980] Trial 53 finished with value: 3.307949185371399 and parameters: {'num_experts': 4, 'expert_hidden_units': 180, 'lr': 0.00847254013852912}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,072] Trial 54 finished with value: 3.316297262907028 and parameters: {'num_experts': 4, 'expert_hidden_units': 217, 'lr': 0.009886749150027636}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,166] Trial 55 finished with value: 3.3015197813510895 and parameters: {'num_experts': 4, 'expert_hidden_units': 167, 'lr': 0.008249082715257003}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,266] Trial 56 finished with value: 3.340254455804825 and parameters: {'num_experts': 4, 'expert_hidden_units': 166, 'lr': 0.006235440412344862}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,370] Trial 57 finished with value: 3.310729891061783 and parameters: {'num_experts': 4, 'expert_hidden_units': 189, 'lr': 0.00816473831040193}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,467] Trial 58 finished with value: 4.34592741727829 and parameters: {'num_experts': 4, 'expert_hidden_units': 227, 'lr': 0.0001594058275641548}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,563] Trial 59 finished with value: 3.4050309360027313 and parameters: {'num_experts': 4, 'expert_hidden_units': 207, 'lr': 0.0034585344686825087}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,689] Trial 60 finished with value: 3.733239769935608 and parameters: {'num_experts': 8, 'expert_hidden_units': 198, 'lr': 0.004211927207228434}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,787] Trial 61 finished with value: 3.3135293424129486 and parameters: {'num_experts': 4, 'expert_hidden_units': 157, 'lr': 0.008635637644421072}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,883] Trial 62 finished with value: 3.3426389396190643 and parameters: {'num_experts': 4, 'expert_hidden_units': 168, 'lr': 0.0068617713730087905}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:26,975] Trial 63 finished with value: 3.294688105583191 and parameters: {'num_experts': 4, 'expert_hidden_units': 177, 'lr': 0.0084132518324526}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,073] Trial 64 finished with value: 3.2910106480121613 and parameters: {'num_experts': 4, 'expert_hidden_units': 192, 'lr': 0.006034744311670069}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,170] Trial 65 finished with value: 3.3270250856876373 and parameters: {'num_experts': 4, 'expert_hidden_units': 193, 'lr': 0.00582376276371038}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,282] Trial 66 finished with value: 3.3385868966579437 and parameters: {'num_experts': 4, 'expert_hidden_units': 186, 'lr': 0.004959464848032323}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,380] Trial 67 finished with value: 3.655180484056473 and parameters: {'num_experts': 4, 'expert_hidden_units': 200, 'lr': 0.0025178235582339935}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,482] Trial 68 finished with value: 3.308347851037979 and parameters: {'num_experts': 4, 'expert_hidden_units': 175, 'lr': 0.009993007939124388}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,580] Trial 69 finished with value: 3.396272599697113 and parameters: {'num_experts': 4, 'expert_hidden_units': 143, 'lr': 0.006648704306054581}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,690] Trial 70 finished with value: 3.3278791308403015 and parameters: {'num_experts': 5, 'expert_hidden_units': 212, 'lr': 0.005730679629618184}. Best is trial 48 with value: 3.280551642179489.
+[I 2025-10-04 12:39:27,788] Trial 71 finished with value: 3.279967427253723 and parameters: {'num_experts': 4, 'expert_hidden_units': 185, 'lr': 0.008481888158413387}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:27,886] Trial 72 finished with value: 3.2869220674037933 and parameters: {'num_experts': 4, 'expert_hidden_units': 184, 'lr': 0.008817854013236027}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:27,976] Trial 73 finished with value: 3.3143636286258698 and parameters: {'num_experts': 4, 'expert_hidden_units': 185, 'lr': 0.008757367655098816}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,079] Trial 74 finished with value: 3.3170310854911804 and parameters: {'num_experts': 4, 'expert_hidden_units': 194, 'lr': 0.007211129377574143}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,176] Trial 75 finished with value: 3.319845050573349 and parameters: {'num_experts': 4, 'expert_hidden_units': 202, 'lr': 0.006644864535896795}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,271] Trial 76 finished with value: 3.2857658565044403 and parameters: {'num_experts': 4, 'expert_hidden_units': 177, 'lr': 0.008996446463543766}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,374] Trial 77 finished with value: 3.342042952775955 and parameters: {'num_experts': 4, 'expert_hidden_units': 177, 'lr': 0.005745405159214851}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,472] Trial 78 finished with value: 4.3950841426849365 and parameters: {'num_experts': 4, 'expert_hidden_units': 64, 'lr': 0.009190951990677957}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,574] Trial 79 finished with value: 3.42570161819458 and parameters: {'num_experts': 4, 'expert_hidden_units': 161, 'lr': 0.0045927987339259456}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,680] Trial 80 finished with value: 3.416255235671997 and parameters: {'num_experts': 4, 'expert_hidden_units': 127, 'lr': 0.007247363116931122}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,784] Trial 81 finished with value: 3.2916392385959625 and parameters: {'num_experts': 4, 'expert_hidden_units': 188, 'lr': 0.007824785074279014}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,876] Trial 82 finished with value: 3.2958338856697083 and parameters: {'num_experts': 4, 'expert_hidden_units': 184, 'lr': 0.009000623386521842}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:28,975] Trial 83 finished with value: 3.2906104922294617 and parameters: {'num_experts': 4, 'expert_hidden_units': 189, 'lr': 0.0072539251858105246}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,084] Trial 84 finished with value: 3.298792064189911 and parameters: {'num_experts': 4, 'expert_hidden_units': 191, 'lr': 0.00744035741484452}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,179] Trial 85 finished with value: 3.348081201314926 and parameters: {'num_experts': 4, 'expert_hidden_units': 170, 'lr': 0.006525192562647036}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,278] Trial 86 finished with value: 3.3084455132484436 and parameters: {'num_experts': 4, 'expert_hidden_units': 187, 'lr': 0.0053716791303271795}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,385] Trial 87 finished with value: 4.331695854663849 and parameters: {'num_experts': 5, 'expert_hidden_units': 205, 'lr': 0.00039297787403834254}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,485] Trial 88 finished with value: 3.2992157340049744 and parameters: {'num_experts': 4, 'expert_hidden_units': 180, 'lr': 0.009852271812813838}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,579] Trial 89 finished with value: 3.283818393945694 and parameters: {'num_experts': 4, 'expert_hidden_units': 194, 'lr': 0.007978261047298717}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,675] Trial 90 finished with value: 3.366947650909424 and parameters: {'num_experts': 4, 'expert_hidden_units': 193, 'lr': 0.004891078502273875}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,777] Trial 91 finished with value: 3.2807550728321075 and parameters: {'num_experts': 4, 'expert_hidden_units': 212, 'lr': 0.007747492816139885}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,876] Trial 92 finished with value: 3.293906509876251 and parameters: {'num_experts': 4, 'expert_hidden_units': 212, 'lr': 0.006195433176117849}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:29,972] Trial 93 finished with value: 3.2866960763931274 and parameters: {'num_experts': 4, 'expert_hidden_units': 221, 'lr': 0.007560790500328114}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:30,071] Trial 94 finished with value: 3.3072341084480286 and parameters: {'num_experts': 4, 'expert_hidden_units': 223, 'lr': 0.0075661034565395625}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:30,170] Trial 95 finished with value: 3.3024214804172516 and parameters: {'num_experts': 4, 'expert_hidden_units': 232, 'lr': 0.008898966364385082}. Best is trial 71 with value: 3.279967427253723.
+[I 2025-10-04 12:39:30,283] Trial 96 finished with value: 3.2397530674934387 and parameters: {'num_experts': 4, 'expert_hidden_units': 240, 'lr': 0.007779449594796639}. Best is trial 96 with value: 3.2397530674934387.
+[I 2025-10-04 12:39:30,390] Trial 97 finished with value: 3.403861790895462 and parameters: {'num_experts': 5, 'expert_hidden_units': 246, 'lr': 0.003759615207802768}. Best is trial 96 with value: 3.2397530674934387.
+[I 2025-10-04 12:39:30,500] Trial 98 finished with value: 3.2927226424217224 and parameters: {'num_experts': 4, 'expert_hidden_units': 238, 'lr': 0.007991451047673015}. Best is trial 96 with value: 3.2397530674934387.
+[I 2025-10-04 12:39:30,602] Trial 99 finished with value: 3.89678817987442 and parameters: {'num_experts': 4, 'expert_hidden_units': 230, 'lr': 0.0013518061405330664}. Best is trial 96 with value: 3.2397530674934387.
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000836 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.074707
+[LightGBM] [Info] Start training from score -1.122185
+[LightGBM] [Info] Start training from score -1.099509
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000755 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.075582
+[LightGBM] [Info] Start training from score -1.100406
+[LightGBM] [Info] Start training from score -1.120352
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000448 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.090580
+[LightGBM] [Info] Start training from score -1.107613
+[LightGBM] [Info] Start training from score -1.097717
+Best trial: score 3.2397530674934387,/nparams {'num_experts': 4, 'expert_hidden_units': 240, 'lr': 0.007779449594796639}
+Starting epoch 1/200
+Traceback (most recent call last):
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 56, in <module>
+    main(sys.argv[1:])
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 52, in main
+    return runpy.run_path(target, run_name='__main__')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "3_Lightgbm+mmoe.py", line 317, in <module>
+    val_outputs = model(X_test)
+                  ^^^^^
+NameError: name 'model' is not defined
+[2025-10-04 12:39:31] <== END mmoe_lightgbm rc=1
+[2025-10-04 12:39:31] ABORT due to failure at step mmoe_lightgbm. Re-run with --resume to continue after fixing.
+[2025-10-04 12:39:52] skip completed: baseline_table
+[2025-10-04 12:39:52] skip completed: baselines
+[2025-10-04 12:39:52] skip completed: hetero_experts
+[2025-10-04 12:39:52] ==> START mmoe_lightgbm: ['python3', '3_Lightgbm+mmoe.py']
+$ python3 3_Lightgbm+mmoe.py
+[runner] MPLBACKEND=Agg (plots will be saved, not shown)
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/fameifanqie/envs/3.10/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[I 2025-10-04 12:39:55,939] A new study created in memory with name: no-name-2ab08eab-b5e7-4cfc-b6ab-f3180d8fb041
+[I 2025-10-04 12:39:56,678] Trial 0 finished with value: 3.509798437356949 and parameters: {'num_experts': 8, 'expert_hidden_units': 235, 'lr': 0.004546578592206945}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:56,793] Trial 1 finished with value: 4.3441396951675415 and parameters: {'num_experts': 7, 'expert_hidden_units': 144, 'lr': 0.0012608535471748503}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:56,910] Trial 2 finished with value: 4.395996272563934 and parameters: {'num_experts': 8, 'expert_hidden_units': 88, 'lr': 0.007517635329328585}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,008] Trial 3 finished with value: 3.864054322242737 and parameters: {'num_experts': 5, 'expert_hidden_units': 214, 'lr': 0.001919357710639225}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,126] Trial 4 finished with value: 4.0139192044734955 and parameters: {'num_experts': 8, 'expert_hidden_units': 223, 'lr': 0.0020355419445590795}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,223] Trial 5 finished with value: 4.250061929225922 and parameters: {'num_experts': 5, 'expert_hidden_units': 173, 'lr': 0.0008518384135273682}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,317] Trial 6 finished with value: 3.5209062695503235 and parameters: {'num_experts': 4, 'expert_hidden_units': 157, 'lr': 0.00490071221264901}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,430] Trial 7 finished with value: 3.5635999739170074 and parameters: {'num_experts': 7, 'expert_hidden_units': 183, 'lr': 0.006527342879876425}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,526] Trial 8 finished with value: 3.5103700160980225 and parameters: {'num_experts': 5, 'expert_hidden_units': 148, 'lr': 0.006323497227294592}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,629] Trial 9 finished with value: 4.373363435268402 and parameters: {'num_experts': 6, 'expert_hidden_units': 207, 'lr': 0.00013639349502052002}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,744] Trial 10 finished with value: 4.2888143658638 and parameters: {'num_experts': 7, 'expert_hidden_units': 255, 'lr': 0.0005672047136394621}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,863] Trial 11 finished with value: 4.322847962379456 and parameters: {'num_experts': 5, 'expert_hidden_units': 106, 'lr': 0.003607188988226067}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:57,963] Trial 12 finished with value: 4.062433362007141 and parameters: {'num_experts': 4, 'expert_hidden_units': 129, 'lr': 0.003079070560467694}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:58,071] Trial 13 finished with value: 4.398390412330627 and parameters: {'num_experts': 6, 'expert_hidden_units': 66, 'lr': 0.009738903896217576}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:58,185] Trial 14 finished with value: 4.323435962200165 and parameters: {'num_experts': 6, 'expert_hidden_units': 255, 'lr': 0.0003805635725520478}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:58,317] Trial 15 finished with value: 4.337749361991882 and parameters: {'num_experts': 8, 'expert_hidden_units': 125, 'lr': 0.0027117300005539136}. Best is trial 0 with value: 3.509798437356949.
+[I 2025-10-04 12:39:58,428] Trial 16 finished with value: 3.420499563217163 and parameters: {'num_experts': 5, 'expert_hidden_units': 193, 'lr': 0.0048678300834653345}. Best is trial 16 with value: 3.420499563217163.
+[I 2025-10-04 12:39:58,549] Trial 17 finished with value: 4.363796353340149 and parameters: {'num_experts': 6, 'expert_hidden_units': 192, 'lr': 0.0002565560734058352}. Best is trial 16 with value: 3.420499563217163.
+[I 2025-10-04 12:39:58,679] Trial 18 finished with value: 4.184274792671204 and parameters: {'num_experts': 7, 'expert_hidden_units': 228, 'lr': 0.0011228625767722062}. Best is trial 16 with value: 3.420499563217163.
+[I 2025-10-04 12:39:58,802] Trial 19 finished with value: 3.253388077020645 and parameters: {'num_experts': 4, 'expert_hidden_units': 242, 'lr': 0.004250019419369756}. Best is trial 19 with value: 3.253388077020645.
+[I 2025-10-04 12:39:58,933] Trial 20 finished with value: 3.8378786146640778 and parameters: {'num_experts': 4, 'expert_hidden_units': 200, 'lr': 0.0017239844697544437}. Best is trial 19 with value: 3.253388077020645.
+[I 2025-10-04 12:39:59,053] Trial 21 finished with value: 3.2497635185718536 and parameters: {'num_experts': 4, 'expert_hidden_units': 234, 'lr': 0.004427036202981087}. Best is trial 21 with value: 3.2497635185718536.
+[I 2025-10-04 12:39:59,182] Trial 22 finished with value: 3.170791447162628 and parameters: {'num_experts': 4, 'expert_hidden_units': 237, 'lr': 0.004086207169947262}. Best is trial 22 with value: 3.170791447162628.
+[I 2025-10-04 12:39:59,322] Trial 23 finished with value: 3.499034345149994 and parameters: {'num_experts': 4, 'expert_hidden_units': 239, 'lr': 0.002528494643293344}. Best is trial 22 with value: 3.170791447162628.
+[I 2025-10-04 12:39:59,471] Trial 24 finished with value: 3.1294291615486145 and parameters: {'num_experts': 4, 'expert_hidden_units': 245, 'lr': 0.009012264775573564}. Best is trial 24 with value: 3.1294291615486145.
+[I 2025-10-04 12:39:59,591] Trial 25 finished with value: 3.2590304017066956 and parameters: {'num_experts': 4, 'expert_hidden_units': 218, 'lr': 0.009550570899957932}. Best is trial 24 with value: 3.1294291615486145.
+[I 2025-10-04 12:39:59,722] Trial 26 finished with value: 3.1918051540851593 and parameters: {'num_experts': 4, 'expert_hidden_units': 247, 'lr': 0.007150935084125208}. Best is trial 24 with value: 3.1294291615486145.
+[I 2025-10-04 12:39:59,840] Trial 27 finished with value: 3.2507974803447723 and parameters: {'num_experts': 5, 'expert_hidden_units': 254, 'lr': 0.0071405428807490645}. Best is trial 24 with value: 3.1294291615486145.
+[I 2025-10-04 12:39:59,955] Trial 28 finished with value: 3.1285231709480286 and parameters: {'num_experts': 4, 'expert_hidden_units': 243, 'lr': 0.007814568934835188}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,068] Trial 29 finished with value: 3.2822717130184174 and parameters: {'num_experts': 5, 'expert_hidden_units': 230, 'lr': 0.00990920815527011}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,187] Trial 30 finished with value: 3.2699809968471527 and parameters: {'num_experts': 4, 'expert_hidden_units': 210, 'lr': 0.0052790310063393344}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,296] Trial 31 finished with value: 3.194512516260147 and parameters: {'num_experts': 4, 'expert_hidden_units': 243, 'lr': 0.007761898388729975}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,402] Trial 32 finished with value: 3.2386505007743835 and parameters: {'num_experts': 4, 'expert_hidden_units': 242, 'lr': 0.00588529527305285}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,516] Trial 33 finished with value: 3.3725787103176117 and parameters: {'num_experts': 4, 'expert_hidden_units': 227, 'lr': 0.003469556092510042}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,645] Trial 34 finished with value: 3.260215699672699 and parameters: {'num_experts': 5, 'expert_hidden_units': 247, 'lr': 0.00760418803391251}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,751] Trial 35 finished with value: 3.841275244951248 and parameters: {'num_experts': 4, 'expert_hidden_units': 220, 'lr': 0.0014326093372917412}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,866] Trial 36 finished with value: 4.285629749298096 and parameters: {'num_experts': 5, 'expert_hidden_units': 208, 'lr': 0.0007557255252441355}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:00,971] Trial 37 finished with value: 3.8351078927516937 and parameters: {'num_experts': 4, 'expert_hidden_units': 173, 'lr': 0.0021298552791522755}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,074] Trial 38 finished with value: 3.344343811273575 and parameters: {'num_experts': 4, 'expert_hidden_units': 233, 'lr': 0.003964253202329103}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,179] Trial 39 finished with value: 3.2511165738105774 and parameters: {'num_experts': 5, 'expert_hidden_units': 248, 'lr': 0.008009593852458799}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,278] Trial 40 finished with value: 3.2667082250118256 and parameters: {'num_experts': 4, 'expert_hidden_units': 220, 'lr': 0.0055656680727427035}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,374] Trial 41 finished with value: 3.240459769964218 and parameters: {'num_experts': 4, 'expert_hidden_units': 241, 'lr': 0.007736780139641708}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,481] Trial 42 finished with value: 3.23113751411438 and parameters: {'num_experts': 4, 'expert_hidden_units': 250, 'lr': 0.006374232209906121}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,583] Trial 43 finished with value: 3.2048231065273285 and parameters: {'num_experts': 4, 'expert_hidden_units': 235, 'lr': 0.008616883271071739}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,705] Trial 44 finished with value: 3.24474036693573 and parameters: {'num_experts': 5, 'expert_hidden_units': 256, 'lr': 0.006598442860334495}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,816] Trial 45 finished with value: 3.274785339832306 and parameters: {'num_experts': 4, 'expert_hidden_units': 215, 'lr': 0.005515370083838647}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:01,931] Trial 46 finished with value: 3.502043843269348 and parameters: {'num_experts': 5, 'expert_hidden_units': 225, 'lr': 0.003331808234003389}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,035] Trial 47 finished with value: 3.3378289937973022 and parameters: {'num_experts': 4, 'expert_hidden_units': 202, 'lr': 0.004535647423386764}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,140] Trial 48 finished with value: 3.242718607187271 and parameters: {'num_experts': 4, 'expert_hidden_units': 246, 'lr': 0.007342930396750281}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,266] Trial 49 finished with value: 4.370056450366974 and parameters: {'num_experts': 5, 'expert_hidden_units': 177, 'lr': 0.00013143279347856517}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,385] Trial 50 finished with value: 3.308784544467926 and parameters: {'num_experts': 5, 'expert_hidden_units': 163, 'lr': 0.008678996935905672}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,490] Trial 51 finished with value: 3.221084028482437 and parameters: {'num_experts': 4, 'expert_hidden_units': 234, 'lr': 0.009855672286005092}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,585] Trial 52 finished with value: 3.2328034341335297 and parameters: {'num_experts': 4, 'expert_hidden_units': 236, 'lr': 0.007959812060730537}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,685] Trial 53 finished with value: 3.2159201204776764 and parameters: {'num_experts': 4, 'expert_hidden_units': 246, 'lr': 0.006010612181331045}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,786] Trial 54 finished with value: 3.888515740633011 and parameters: {'num_experts': 4, 'expert_hidden_units': 95, 'lr': 0.004942390932976171}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,889] Trial 55 finished with value: 3.261730343103409 and parameters: {'num_experts': 4, 'expert_hidden_units': 225, 'lr': 0.008474821864388145}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:02,995] Trial 56 finished with value: 4.356742262840271 and parameters: {'num_experts': 4, 'expert_hidden_units': 239, 'lr': 0.00018970481584334637}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:03,142] Trial 57 finished with value: 3.3614208698272705 and parameters: {'num_experts': 8, 'expert_hidden_units': 252, 'lr': 0.0066370022831668315}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:03,258] Trial 58 finished with value: 3.667322725057602 and parameters: {'num_experts': 7, 'expert_hidden_units': 191, 'lr': 0.00395754735601125}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:03,356] Trial 59 finished with value: 4.374875962734222 and parameters: {'num_experts': 4, 'expert_hidden_units': 134, 'lr': 0.0001001915322605937}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:03,471] Trial 60 finished with value: 3.508761167526245 and parameters: {'num_experts': 5, 'expert_hidden_units': 233, 'lr': 0.0027952410621965447}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:03,571] Trial 61 finished with value: 3.1777323186397552 and parameters: {'num_experts': 4, 'expert_hidden_units': 244, 'lr': 0.0059357426992440775}. Best is trial 28 with value: 3.1285231709480286.
+[I 2025-10-04 12:40:03,674] Trial 62 finished with value: 2.9431736767292023 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.008617018145605506}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:03,776] Trial 63 finished with value: 3.184605360031128 and parameters: {'num_experts': 4, 'expert_hidden_units': 255, 'lr': 0.004771705785257184}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:03,882] Trial 64 finished with value: 3.21771776676178 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.005037929316511979}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,007] Trial 65 finished with value: 3.2911256849765778 and parameters: {'num_experts': 4, 'expert_hidden_units': 246, 'lr': 0.0037128199565865634}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,158] Trial 66 finished with value: 4.2685325145721436 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.0004103505838476916}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,281] Trial 67 finished with value: 3.2439231872558594 and parameters: {'num_experts': 4, 'expert_hidden_units': 239, 'lr': 0.004504470435213096}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,409] Trial 68 finished with value: 3.389569789171219 and parameters: {'num_experts': 4, 'expert_hidden_units': 228, 'lr': 0.002959605164497199}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,549] Trial 69 finished with value: 3.6197734475135803 and parameters: {'num_experts': 6, 'expert_hidden_units': 248, 'lr': 0.002398125036966914}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,677] Trial 70 finished with value: 3.2628160417079926 and parameters: {'num_experts': 4, 'expert_hidden_units': 213, 'lr': 0.00606227647321969}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,791] Trial 71 finished with value: 3.256398558616638 and parameters: {'num_experts': 4, 'expert_hidden_units': 242, 'lr': 0.009130690255851304}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:04,901] Trial 72 finished with value: 3.1873899102211 and parameters: {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.006991885225224389}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,003] Trial 73 finished with value: 3.230696350336075 and parameters: {'num_experts': 4, 'expert_hidden_units': 253, 'lr': 0.006552303637613993}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,108] Trial 74 finished with value: 4.395175039768219 and parameters: {'num_experts': 4, 'expert_hidden_units': 67, 'lr': 0.006939295889343875}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,207] Trial 75 finished with value: 3.2462897896766663 and parameters: {'num_experts': 4, 'expert_hidden_units': 250, 'lr': 0.005064286420105851}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,321] Trial 76 finished with value: 3.2494498789310455 and parameters: {'num_experts': 4, 'expert_hidden_units': 231, 'lr': 0.005601243490632723}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,423] Trial 77 finished with value: 3.2608322203159332 and parameters: {'num_experts': 4, 'expert_hidden_units': 243, 'lr': 0.009824302901314278}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,526] Trial 78 finished with value: 3.2781838178634644 and parameters: {'num_experts': 5, 'expert_hidden_units': 238, 'lr': 0.007259027607163711}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,622] Trial 79 finished with value: 3.714684337377548 and parameters: {'num_experts': 4, 'expert_hidden_units': 249, 'lr': 0.0016683233585485398}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,727] Trial 80 finished with value: 4.213233292102814 and parameters: {'num_experts': 5, 'expert_hidden_units': 228, 'lr': 0.0007682411245318866}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,834] Trial 81 finished with value: 3.2663349509239197 and parameters: {'num_experts': 4, 'expert_hidden_units': 245, 'lr': 0.008286037497563117}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:05,931] Trial 82 finished with value: 3.1725962460041046 and parameters: {'num_experts': 4, 'expert_hidden_units': 252, 'lr': 0.007236156108105226}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,024] Trial 83 finished with value: 3.227010577917099 and parameters: {'num_experts': 4, 'expert_hidden_units': 252, 'lr': 0.005973527951634692}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,124] Trial 84 finished with value: 3.259071409702301 and parameters: {'num_experts': 4, 'expert_hidden_units': 221, 'lr': 0.004219757454025012}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,243] Trial 85 finished with value: 3.2934422194957733 and parameters: {'num_experts': 6, 'expert_hidden_units': 238, 'lr': 0.007145559441412085}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,345] Trial 86 finished with value: 3.250123471021652 and parameters: {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.008899804320080874}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,442] Trial 87 finished with value: 3.228291630744934 and parameters: {'num_experts': 4, 'expert_hidden_units': 250, 'lr': 0.005589440412142516}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,544] Trial 88 finished with value: 3.22922420501709 and parameters: {'num_experts': 4, 'expert_hidden_units': 243, 'lr': 0.007899445722882379}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,639] Trial 89 finished with value: 3.4443826973438263 and parameters: {'num_experts': 4, 'expert_hidden_units': 232, 'lr': 0.0032292743169236976}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,745] Trial 90 finished with value: 3.3302768766880035 and parameters: {'num_experts': 4, 'expert_hidden_units': 154, 'lr': 0.006654258601638774}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,848] Trial 91 finished with value: 3.2308324575424194 and parameters: {'num_experts': 4, 'expert_hidden_units': 243, 'lr': 0.007752476099713413}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:06,944] Trial 92 finished with value: 3.2560820877552032 and parameters: {'num_experts': 4, 'expert_hidden_units': 251, 'lr': 0.008903866858376387}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,041] Trial 93 finished with value: 3.2313694953918457 and parameters: {'num_experts': 4, 'expert_hidden_units': 238, 'lr': 0.004652595798293567}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,147] Trial 94 finished with value: 3.1785417199134827 and parameters: {'num_experts': 4, 'expert_hidden_units': 247, 'lr': 0.0053534730377428116}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,251] Trial 95 finished with value: 3.2222187221050262 and parameters: {'num_experts': 4, 'expert_hidden_units': 247, 'lr': 0.006028513190435349}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,350] Trial 96 finished with value: 3.970688909292221 and parameters: {'num_experts': 4, 'expert_hidden_units': 116, 'lr': 0.003708488324087059}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,449] Trial 97 finished with value: 3.2047348022460938 and parameters: {'num_experts': 4, 'expert_hidden_units': 236, 'lr': 0.005181406005531359}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,555] Trial 98 finished with value: 3.1744629740715027 and parameters: {'num_experts': 4, 'expert_hidden_units': 252, 'lr': 0.004091953657823766}. Best is trial 62 with value: 2.9431736767292023.
+[I 2025-10-04 12:40:07,669] Trial 99 finished with value: 3.2136438190937042 and parameters: {'num_experts': 4, 'expert_hidden_units': 253, 'lr': 0.004037404421849526}. Best is trial 62 with value: 2.9431736767292023.
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.001200 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.074707
+[LightGBM] [Info] Start training from score -1.122185
+[LightGBM] [Info] Start training from score -1.099509
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000586 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.079970
+[LightGBM] [Info] Start training from score -1.103103
+[LightGBM] [Info] Start training from score -1.113053
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000498 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4092
+[LightGBM] [Info] Number of data points in the train set: 3348, number of used features: 27
+[LightGBM] [Info] Start training from score -1.072086
+[LightGBM] [Info] Start training from score -1.111236
+[LightGBM] [Info] Start training from score -1.113053
+Best trial: score 2.9431736767292023,/nparams {'num_experts': 4, 'expert_hidden_units': 256, 'lr': 0.008617018145605506}
+Starting epoch 1/200
+Traceback (most recent call last):
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 56, in <module>
+    main(sys.argv[1:])
+  File "/mnt/f/肺病虚弱预测/肺病人群虚弱预测/肺病预测虚弱code/runner_wrapper.py", line 52, in main
+    return runpy.run_path(target, run_name='__main__')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "3_Lightgbm+mmoe.py", line 317, in <module>
+    val_outputs = model(X_test)
+                  ^^^^^
+NameError: name 'model' is not defined
+[2025-10-04 12:40:08] <== END mmoe_lightgbm rc=1
+[2025-10-04 12:40:08] ABORT due to failure at step mmoe_lightgbm. Re-run with --resume to continue after fixing.
